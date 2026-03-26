@@ -1,0 +1,23 @@
+body{
+    background-color: tomato;
+}
+h1{
+    border: 5px dashed;
+    text-align: center;
+    font-size:  100px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+span{
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 5px;
+    display: flex;
+    align-content: baseline;
+    justify-content: center;
+    flex-direction: column;
+    text-decoration: none;
+    max-width: fit-content;
+    font size: 30px;
+    color: rgb(5, 3, 2);
+}
